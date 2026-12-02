@@ -3,7 +3,7 @@
 Name: Branden Reyes
 Date: December 2, 2026
 
-Introduction
+# Introduction
 
 When I started this course, I thought of software development mostly as writing code that runs. I could write a working Python script, but I had never managed a shared codebase, worked in sprints, or connected an application to an outside service. Over the semester I came to see development as a professional practice that depends on version control, planning, communication, and judgment as much as syntax. This reflection covers the skills I gained, what I learned from team and independent work, and how this micro-credential will shape my career.
 
